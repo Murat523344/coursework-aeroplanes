@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+poetry.lock
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+data/*.json
+!data/.gitkeep
